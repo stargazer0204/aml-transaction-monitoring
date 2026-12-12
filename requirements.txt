@@ -1,0 +1,9 @@
+duckdb
+pandas
+pyarrow
+networkx
+scikit-learn
+matplotlib
+seaborn
+jupyter
+ipykernel
