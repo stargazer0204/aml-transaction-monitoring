@@ -1,0 +1,21 @@
+# AML Transaction Monitoring
+
+Detecting money laundering in 5M+ bank transactions using SQL rules, graph analysis and a Power BI dashboard.
+
+> 🚧 Work in progress
+
+## Dataset
+[IBM Transactions for Anti Money Laundering (AML)](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml), HI-Small version
+(5,078,345 synthetic transactions, 0.102% laundering). Not included in this repo due to size.
+Download `HI-Small_Trans.csv` and `HI-Small_Patterns.txt` into `data/raw/`.
+
+## Progress
+- [x] Phase 1: Data loading (DuckDB) + EDA (9 findings, incl. a data-leakage trap)
+- [x] Phase 2, Rule 1: Fan-Out (ACH filter + hub exclusion → 2.8× more launderers caught at equal alert volume)
+- [ ] Rule 2: Rapid Pass-Through
+- [ ] Graph patterns (NetworkX)
+- [ ] Account risk score
+- [ ] Power BI dashboard
+
+## Tech stack
+Python, SQL (DuckDB), Pandas, NetworkX, Scikit-learn, Power BI
