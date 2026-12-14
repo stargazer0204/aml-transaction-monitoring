@@ -11,10 +11,10 @@ Download `HI-Small_Trans.csv` and `HI-Small_Patterns.txt` into `data/raw/`.
 
 ## Progress
 - [x] Phase 1: Data loading (DuckDB) + EDA (9 findings, incl. a data-leakage trap)
-- [x] Phase 2, Rule 1: Fan-Out (ACH filter + hub exclusion → 2.8× more launderers caught at equal alert volume)
+- [x] Rule 1: Fan-Out (ACH filter + hub exclusion → 2.8× more launderers caught at equal alert volume)
 - [x] Rule 2: Courier / Pass-Through (USD conversion + 72h next-hop → combined with Rule 1: 2.8× more launderers caught, 12.5× lift)
-- [ ] Graph patterns (NetworkX)
-- [ ] Account risk score
+- [x] Rule 3: Loop detection with NetworkX (SCC size ≥ 5 → 95.5% precision, 141× lift, leakage-checked)
+- [x] Account risk score (hybrid: loop override + points scorecard → 88% precision in the top 250; beat logistic regression)
 - [ ] Power BI dashboard
 
 ## Tech stack
